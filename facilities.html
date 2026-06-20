@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Facilities — Gwadar Shinwari Restaurant</title>
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<style>
+.facility-detail-card {
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-card);border:1px solid rgba(200,150,62,0.12);
+  transition:all var(--transition);
+}
+.facility-detail-card:hover{transform:translateY(-4px);border-color:var(--gold);}
+.facility-detail-img{
+  width:100%;height:220px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:4rem;color:#fff;
+  flex-direction:column;gap:0.5rem;
+}
+.facility-detail-img span{font-size:0.82rem;letter-spacing:0.1em;text-transform:uppercase;opacity:0.8;}
+.facility-detail-body{padding:1.75rem;}
+.facility-detail-body h3{font-size:1.35rem;color:var(--charcoal);margin-bottom:0.6rem;}
+.facility-detail-body p{font-size:0.92rem;color:#6B5B3E;line-height:1.7;margin-bottom:1rem;}
+.facility-tag{display:inline-block;background:var(--cream);border:1px solid var(--tan-light);color:var(--gold-dark);
+  font-size:0.75rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;
+  padding:0.25rem 0.7rem;border-radius:50px;margin:0.15rem;}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo"><span class="logo-main">Gwadar Shinwari</span><span class="logo-sub">Restaurant & BBQ</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a><a href="menu.html">Menu</a>
+      <a href="facilities.html" class="active">Facilities</a>
+      <a href="about.html">About</a><a href="location.html">Location</a>
+      <a href="reviews.html">Reviews</a><a href="contact.html">Contact</a>
+    </div>
+    <a href="booking.html" class="btn btn-gold nav-cta btn-sm">Book a Table</a>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav-mobile">
+    <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="facilities.html">Facilities</a>
+    <a href="about.html">About</a><a href="location.html">Location</a>
+    <a href="reviews.html">Reviews</a><a href="contact.html">Contact</a>
+    <a href="booking.html" style="color:var(--gold-light)">📅 Book a Table</a>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="hero-eyebrow" style="justify-content:center;display:flex;">World-Class Amenities</div>
+    <h1>Our Facilities</h1>
+    <p style="color:var(--tan-light);margin-top:0.5rem;">Everything we've built to make your dining experience exceptional</p>
+    <div class="breadcrumb"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span>Facilities</span></div>
+  </div>
+</div>
+
+<!-- INTRO -->
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="section-eyebrow">Comfort & Convenience</span>
+      <h2 class="section-title">Built for Every Guest</h2>
+      <p class="section-subtitle">At Gwadar Shinwari, we believe great food deserves a great environment. Here's everything we've designed to make you feel at home.</p>
+    </div>
+
+    <div class="grid-2" style="gap:1.75rem;">
+
+      <div class="facility-detail-card fade-in">
+        <div class="facility-detail-img" style="background:linear-gradient(135deg,#1A1208,#3A2A10);">
+          <i class="fas fa-parking"></i><span>Parking</span>
+        </div>
+        <div class="facility-detail-body">
+          <h3>Free Parking Lot</h3>
+          <p>We offer a large, secure, and well-lit parking lot — completely free for all our dining guests. Whether you arrive in a car, SUV, or motorcycle, we've got your parking covered. No worries about meters or time limits.</p>
+          <span class="facility-tag">✓ Completely Free</span>
+          <span class="facility-tag">✓ Secure & Lit</span>
+          <span class="facility-tag">✓ Large Capacity</span>
+        </div>
+      </div>
+
+      <div class="facility-detail-card fade-in">
+        <div class="facility-detail-img" style="background:linear-gradient(135deg,#082A1A,#0A4A28);">
+          <i class="fas fa-umbrella-beach"></i><span>Outdoor</span>
+        </div>
+        <div class="facility-detail-body">
+          <h3>Outdoor Seating Area</h3>
+          <p>Dine under Gwadar's open skies in our beautifully landscaped outdoor seating area. Enjoy the cool sea breeze alongside your meal, perfect for evenings and family outings. Shaded canopies provide comfort during the day.</p>
+          <span class="facility-tag">✓ Sea Breeze View</span>
+          <span class="facility-tag">✓ Shaded Canopies</span>
+          <span class="facility-tag">✓ Evening Lighting</span>
+        </div>
+      </div>
+
+      <div class="facility-detail-card fade-in">
+        <div class="facility-detail-img" style="background:linear-gradient(135deg,#1A1008,#4A3020);">
+          <i class="fas fa-users"></i><span>Family</span>
+        </div>
+        <div class="facility-detail-body">
+          <h3>Family Dining Area</h3>
+          <p>Our dedicated family dining hall offers privacy, comfort, and ample space for family gatherings and group dinners. With privacy screens, comfortable seating, and attentive service, your family occasions are our priority.</p>
+          <span class="facility-tag">✓ Private Screens</span>
+          <span class="facility-tag">✓ Group Seating</span>
+          <span class="facility-tag">✓ Dedicated Service</span>
+        </div>
+      </div>
+
+      <div class="facility-detail-card fade-in">
+        <div class="facility-detail-img" style="background:linear-gradient(135deg,#081A2A,#10283A);">
+          <i class="fas fa-wheelchair"></i><span>Accessible</span>
+        </div>
+        <div class="facility-detail-body">
+          <h3>Wheelchair Accessible</h3>
+          <p>We believe everyone deserves a great dining experience. Our restaurant features wheelchair-friendly ramps, wide aisles between tables, and a fully accessible restroom to ensure all our guests feel welcome and comfortable.</p>
+          <span class="facility-tag">✓ Ramp Access</span>
+          <span class="facility-tag">✓ Wide Aisles</span>
+          <span class="facility-tag">✓ Accessible Restroom</span>
+        </div>
+      </div>
+
+      <div class="facility-detail-card fade-in">
+        <div class="facility-detail-img" style="background:linear-gradient(135deg,#1A0A08,#3A1A10);">
+          <i class="fas fa-box"></i><span>Takeaway</span>
+        </div>
+        <div class="facility-detail-body">
+          <h3>Takeaway Service</h3>
+          <p>Enjoy the full Gwadar Shinwari experience at home. Our entire menu is available for takeaway, packed in hygienic, food-safe containers that keep your food hot and fresh. Order in advance via WhatsApp for fastest service.</p>
+          <span class="facility-tag">✓ Full Menu Available</span>
+          <span class="facility-tag">✓ Hygienic Packaging</span>
+          <span class="facility-tag">✓ WhatsApp Orders</span>
+        </div>
+      </div>
+
+      <div class="facility-detail-card fade-in">
+        <div class="facility-detail-img" style="background:linear-gradient(135deg,#2A1408,#5A2C10);">
+          <i class="fas fa-fire-flame-curved"></i><span>Live BBQ</span>
+        </div>
+        <div class="facility-detail-body">
+          <h3>Live BBQ Cooking Experience</h3>
+          <p>Watch our master BBQ chefs at work over glowing coal pits — it's dinner and a show. The sizzle of fresh meat on coal, the rising smoke, and the incredible aromas make every visit to Gwadar Shinwari an experience you won't forget.</p>
+          <span class="facility-tag">✓ Live Coal Cooking</span>
+          <span class="facility-tag">✓ Open Kitchen View</span>
+          <span class="facility-tag">✓ Authentic Experience</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOURS & INFO -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="section-eyebrow">Practical Info</span>
+      <h2 class="section-title">Good to Know</h2>
+    </div>
+    <div class="grid-3 fade-in">
+      <div class="facility-card">
+        <div class="facility-icon"><i class="fas fa-clock"></i></div>
+        <h3>Opening Hours</h3>
+        <p><strong>Every Day</strong><br/>11:00 AM – 12:00 Midnight<br/>Including public holidays</p>
+      </div>
+      <div class="facility-card">
+        <div class="facility-icon"><i class="fas fa-people-group"></i></div>
+        <h3>Seating Capacity</h3>
+        <p><strong>200+ Guests</strong><br/>Indoor, outdoor & private family halls available for large events and gatherings.</p>
+      </div>
+      <div class="facility-card">
+        <div class="facility-icon"><i class="fas fa-wifi"></i></div>
+        <h3>Free Wi-Fi</h3>
+        <p><strong>High-Speed Internet</strong><br/>Complimentary Wi-Fi throughout the restaurant — indoor and outdoor areas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-banner">
+  <div class="container">
+    <h2>Experience It for Yourself</h2>
+    <p>Come visit us in Gwadar and experience these facilities in person.</p>
+    <div class="cta-btns">
+      <a href="booking.html" class="btn btn-gold btn-lg"><i class="fas fa-calendar-check"></i> Book a Table</a>
+      <a href="location.html" class="btn btn-outline btn-lg" style="border-color:#fff;color:#fff;"><i class="fas fa-map-marker-alt"></i> Get Directions</a>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-logo"><span class="logo-main">Gwadar Shinwari</span><span class="logo-sub">Restaurant & BBQ</span></div>
+      <p class="footer-about-text">Authentic Shinwari cuisine in Gwadar since 2010.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Quick Links</h4><ul class="footer-links">
+      <li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li>
+      <li><a href="facilities.html">Facilities</a></li><li><a href="booking.html">Book a Table</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Facilities</h4><ul class="footer-links">
+      <li><a href="facilities.html">Free Parking</a></li><li><a href="facilities.html">Outdoor Seating</a></li>
+      <li><a href="facilities.html">Family Dining</a></li><li><a href="facilities.html">Wheelchair Access</a></li>
+      <li><a href="facilities.html">Live BBQ</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Contact</h4>
+      <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Gwadar, Balochistan</span></div>
+      <div class="footer-contact-item"><i class="fas fa-phone"></i><span>+92 300 123 4567</span></div>
+      <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Daily 11AM – 12AM</span></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container">© 2025 <span>Gwadar Shinwari Restaurant</span>. All rights reserved.</div></div>
+</footer>
+
+<a class="whatsapp-float wa-general-btn"><i class="fab fa-whatsapp"></i><span class="tooltip">Chat on WhatsApp</span></a>
+<script src="script.js"></script>
+</body>
+</html>

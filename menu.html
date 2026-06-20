@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Our Menu — Gwadar Shinwari Restaurant</title>
+<meta name="description" content="Explore Gwadar Shinwari Restaurant's full menu — BBQ, Shinwari Karahi, Family Platters, Drinks and more." />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-main">Gwadar Shinwari</span>
+      <span class="logo-sub">Restaurant & BBQ</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="about.html">About</a>
+      <a href="location.html">Location</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a href="booking.html" class="btn btn-gold nav-cta btn-sm">Book a Table</a>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav-mobile">
+    <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="facilities.html">Facilities</a>
+    <a href="about.html">About</a><a href="location.html">Location</a>
+    <a href="reviews.html">Reviews</a><a href="contact.html">Contact</a>
+    <a href="booking.html" style="color:var(--gold-light)">📅 Book a Table</a>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <div class="hero-eyebrow" style="justify-content:center;display:flex;">Our Menu</div>
+    <h1>Authentic Shinwari Flavours</h1>
+    <p style="color:var(--tan-light);font-size:1.05rem;margin-top:0.5rem;">From live coal BBQ to rich Karahis — discover the full taste of Gwadar Shinwari</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <i class="fas fa-chevron-right"></i>
+      <span>Menu</span>
+    </div>
+  </div>
+</div>
+
+<!-- MENU SECTION -->
+<section class="section">
+  <div class="container">
+    <!-- Filter Bar -->
+    <div class="filter-bar fade-in">
+      <button class="filter-btn active" data-filter="all">All Items</button>
+      <button class="filter-btn" data-filter="bbq"><i class="fas fa-fire"></i> BBQ</button>
+      <button class="filter-btn" data-filter="shinwari"><i class="fas fa-star"></i> Shinwari Special</button>
+      <button class="filter-btn" data-filter="karahi"><i class="fas fa-utensils"></i> Karahi</button>
+      <button class="filter-btn" data-filter="platter"><i class="fas fa-users"></i> Family Platters</button>
+      <button class="filter-btn" data-filter="drinks"><i class="fas fa-coffee"></i> Drinks</button>
+    </div>
+
+    <!-- Menu Grid -->
+    <div class="menu-grid">
+
+      <!-- BBQ Items -->
+      <div class="menu-card fade-in" data-category="bbq">
+        <div class="menu-card-img-placeholder" style="background:linear-gradient(135deg,#3B1A08,#6B3010);">
+          <i class="fas fa-fire"></i><span>BBQ</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-category">BBQ</div>
+          <h3 class="menu-card-name">Seekh Kebab</h3>
+          <p class="menu-card-desc">Spiced minced beef skewers grilled on live coal. Served with mint chutney, sliced onion, and fresh naan.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">Rs 800 <span>/ 6 pcs</span></div>
+            <button class="btn btn-whatsapp btn-sm wa-order-btn" data-item="Seekh Kebab"><i class="fab fa-whatsapp"></i> Order</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="bbq">
+        <div class="menu-card-img-placeholder" style="background:linear-gradient(135deg,#4A1A10,#7A2A18);">
+          <i class="fas fa-drumstick-bite"></i><span>BBQ</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-category">BBQ</div>
+          <h3 class="menu-card-name">Chicken Tikka</h3>
+          <p class="menu-card-desc">Boneless chicken marinated in yoghurt, lemon, and tandoori spices. Juicy, charred, and smoky.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">Rs 700 <span>/ serving</span></div>
+            <button class="btn btn-whatsapp btn-sm wa-order-btn" data-item="Chicken Tikka"><i class="fab fa-whatsapp"></i> Order</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="bbq">
+        <div class="menu-card-img-placeholder" style="background:linear-gradient(135deg,#2A1008,#5A2010);">
+          <i class="fas fa-fire-flame-curved"></i><span>BBQ</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-category">BBQ</div>
+          <h3 class="menu-card-name">Mutton Chops BBQ</h3>
+          <p class="menu-card-desc">Tender lamb chops marinated in whole spices and char-grilled to perfection. A Shinwari staple.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">Rs 1,200 <span>/ 4 pcs</span></div>
+            <button class="btn btn-whatsapp btn-sm wa-order-btn" data-item="Mutton Chops BBQ"><i class="fab fa-whatsapp"></i> Order</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="bbq">
+        <div class="menu-card-img-placeholder" style="background:linear-gradient(135deg,#3A1510,#6A2520);">
+          <i class="fas fa-fire"></i><span>BBQ</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-category">BBQ</div>
+          <h3 class="menu-card-name">Chapli Kebab</h3>
+          <p class="menu-card-desc">The iconic Peshawari flat minced kebab — tomatoes, pomegranate seeds, green chillies, pan-seared crisp.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">Rs 600 <span>/ 4 pcs</span></div>
+            <button class="btn btn-whatsapp btn-sm wa-order-btn" data-item="Chapli Kebab"><i class="fab fa-whatsapp"></i> Order</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Shinwari Special -->
+      <div class="menu-card fade-in" data-category="shinwari">
+        <div class="menu-card-img-placeholder" style="background:linear-gradient(135deg,#1A2508,#2A4010);">
+          <i class="fas fa-star"></i><span>Shinwari Special</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-category">Shinwari Special</div>
+          <h3 class="menu-card-name">Shinwari Karahi</h3>
+          <p class="menu-card-desc">The crown jewel — whole spring chicken in Shinwari masala, coriander, and green chillies. A must-try.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">Rs 1,200 <span>/ serving</span></div>
+            <button class="btn btn-whatsapp btn-sm wa-order-btn" data-item="Shinwari Karahi"><i class="fab fa-whatsapp"></i> Order</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="shinwari">
+        <div class="menu-card-img-placeholder" style="background:linear-gradient(135deg,#0D1A08,#1A3010);">
+          <i class="fas fa-utensils"></i><span>Shinwari Special</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-category">Shinwari Special</div>
+          <h3 class="menu-card-name">Shinwari Pulao</h3>
+          <p class="menu-card-desc">Fragrant slow-cooked rice with tender mutton, whole spices, and caramelised onions — Shinwari tradition.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">Rs 900 <span>/ serving</span></div>
+            <button class="btn btn-whatsapp btn-sm wa-order-btn" data-item="Shinwari Pulao"><i class="fab fa-whatsapp"></i> Order</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="shinwari">
+        <div class="menu-card-img-placeholder" style="background:linear-gradient(135deg,#1A1008,#3A2010);">
+          <i class="fas fa-star"></i><span>Shinwari Special</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-category">Shinwari Special</div>
+          <h3 class="menu-card-name">Peshawari Naan Platter</h3>
+          <p class="menu-card-desc">Buttery, sugar-coated Peshawari naan with dips and chutneys — perfect with any main course.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">Rs 300 <span>/ 4 pcs</span></div>
+            <button class="btn btn-whatsapp btn-sm wa-order-btn" data-item="Peshawari Naan Platter"><i class="fab fa-whatsapp"></i> Order</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Karahi -->
+      <div class="menu-card fade-in" data-category="karahi">
+        <div class="menu-card-img-placeholder" style="background:linear-gradient(135deg,#1A0A0A,#3A1010);">
+          <i class="fas fa-fire-flame-curved"></i><span>Karahi</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-category">Karahi</div>
+          <h3 class="menu-card-name">Mutton Karahi</h3>
+          <p class="menu-card-desc">Slow-cooked mutton in tomatoes, ginger, and whole spices. Rich, fragrant, and utterly satisfying.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">Rs 1,800 <span>/ kg</span></div>
+            <button class="btn btn-whatsapp btn-sm wa-order-btn" data-item="Mutton Karahi"><i class="fab fa-whatsapp"></i> Order</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="karahi">
+        <div class="menu-card-img-placeholder" style="background:linear-gradient(135deg,#181A08,#2C2E10);">
+          <i class="fas fa-utensils"></i><span>Karahi</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-category">Karahi</div>
+          <h3 class="menu-card-name">Chicken Karahi</h3>
+          <p class="menu-card-desc">Farm-fresh chicken cooked fast on high flame with tomatoes, black pepper, and fresh ginger strips.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">Rs 1,100 <span>/ kg</span></div>
+            <button class="btn btn-whatsapp btn-sm wa-order-btn" data-item="Chicken Karahi"><i class="fab fa-whatsapp"></i> Order</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="karahi">
+        <div class="menu-card-img-placeholder" style="background:linear-gradient(135deg,#0D1208,#182010);">
+          <i class="fas fa-fire"></i><span>Karahi</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-category">Karahi</div>
+          <h3 class="menu-card-name">White Karahi</h3>
+          <p class="menu-card-desc">A milder, creamy version with yoghurt-based gravy — delicately spiced for those who prefer less heat.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">Rs 1,300 <span>/ serving</span></div>
+            <button class="btn btn-whatsapp btn-sm wa-order-btn" data-item="White Karahi"><i class="fab fa-whatsapp"></i> Order</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Family Platters -->
+      <div class="menu-card fade-in" data-category="platter">
+        <div class="menu-card-img-placeholder" style="background:linear-gradient(135deg,#1A1008,#4A3010);">
+          <i class="fas fa-users"></i><span>Family Platter</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-category">Family Platters</div>
+          <h3 class="menu-card-name">Grand Family Platter</h3>
+          <p class="menu-card-desc">Whole chicken BBQ + 6 Seekh Kebabs + Mutton Karahi + Pulao + Raita + Naan. Feeds 4–6.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">Rs 4,500 <span>/ platter</span></div>
+            <button class="btn btn-whatsapp btn-sm wa-order-btn" data-item="Grand Family Platter"><i class="fab fa-whatsapp"></i> Order</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="platter">
+        <div class="menu-card-img-placeholder" style="background:linear-gradient(135deg,#2A1A08,#5A3820);">
+          <i class="fas fa-drumstick-bite"></i><span>Family Platter</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-category">Family Platters</div>
+          <h3 class="menu-card-name">BBQ Mega Platter</h3>
+          <p class="menu-card-desc">Tikka Chicken + Mutton Chops + Chapli Kebabs + Seekh Kebabs + Naan & Dips. Feeds 3–5.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">Rs 3,500 <span>/ platter</span></div>
+            <button class="btn btn-whatsapp btn-sm wa-order-btn" data-item="BBQ Mega Platter"><i class="fab fa-whatsapp"></i> Order</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Drinks -->
+      <div class="menu-card fade-in" data-category="drinks">
+        <div class="menu-card-img-placeholder" style="background:linear-gradient(135deg,#082A1A,#104A2A);">
+          <i class="fas fa-coffee"></i><span>Drinks</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-category">Drinks</div>
+          <h3 class="menu-card-name">Kashmiri Chai</h3>
+          <p class="menu-card-desc">Pink salted tea brewed with green tea, milk, and cardamom — the beloved Pakistani tradition.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">Rs 150 <span>/ cup</span></div>
+            <button class="btn btn-whatsapp btn-sm wa-order-btn" data-item="Kashmiri Chai"><i class="fab fa-whatsapp"></i> Order</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="drinks">
+        <div class="menu-card-img-placeholder" style="background:linear-gradient(135deg,#0A1A28,#10283A);">
+          <i class="fas fa-glass-water"></i><span>Drinks</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-category">Drinks</div>
+          <h3 class="menu-card-name">Fresh Lemonade</h3>
+          <p class="menu-card-desc">Freshly squeezed lemon with mint, rock salt, and sparkling water. The perfect BBQ companion.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">Rs 120 <span>/ glass</span></div>
+            <button class="btn btn-whatsapp btn-sm wa-order-btn" data-item="Fresh Lemonade"><i class="fab fa-whatsapp"></i> Order</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="drinks">
+        <div class="menu-card-img-placeholder" style="background:linear-gradient(135deg,#1A0820,#2A1038);">
+          <i class="fas fa-mug-hot"></i><span>Drinks</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-category">Drinks</div>
+          <h3 class="menu-card-name">Doodh Pati Chai</h3>
+          <p class="menu-card-desc">Strong milky tea brewed Pakistani-style — rich, sweet, and warming. Available all day.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">Rs 100 <span>/ cup</span></div>
+            <button class="btn btn-whatsapp btn-sm wa-order-btn" data-item="Doodh Pati Chai"><i class="fab fa-whatsapp"></i> Order</button>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /menu-grid -->
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<div class="cta-banner">
+  <div class="container">
+    <h2>Can't Find What You're Looking For?</h2>
+    <p>Chat with us on WhatsApp for special requests, custom orders, or daily specials.</p>
+    <div class="cta-btns">
+      <button class="btn btn-whatsapp btn-lg wa-general-btn"><i class="fab fa-whatsapp"></i> Ask on WhatsApp</button>
+      <a href="booking.html" class="btn btn-gold btn-lg"><i class="fas fa-calendar-check"></i> Book a Table</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-logo"><span class="logo-main">Gwadar Shinwari</span><span class="logo-sub">Restaurant & BBQ</span></div>
+      <p class="footer-about-text">Authentic Shinwari cuisine served with pride in Gwadar since 2010.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Quick Links</h4><ul class="footer-links">
+      <li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li>
+      <li><a href="facilities.html">Facilities</a></li><li><a href="booking.html">Book a Table</a></li>
+      <li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Menu Categories</h4><ul class="footer-links">
+      <li><a href="menu.html">Shinwari Special</a></li><li><a href="menu.html">BBQ & Kebabs</a></li>
+      <li><a href="menu.html">Karahis</a></li><li><a href="menu.html">Family Platters</a></li>
+      <li><a href="menu.html">Drinks</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Contact Us</h4>
+      <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Gwadar, Balochistan, Pakistan</span></div>
+      <div class="footer-contact-item"><i class="fas fa-phone"></i><span>+92 300 123 4567</span></div>
+      <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Daily 11:00 AM – 12:00 AM</span></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container">© 2025 <span>Gwadar Shinwari Restaurant</span>. All rights reserved.</div></div>
+</footer>
+
+<a class="whatsapp-float wa-general-btn"><i class="fab fa-whatsapp"></i><span class="tooltip">Chat on WhatsApp</span></a>
+<script src="script.js"></script>
+</body>
+</html>

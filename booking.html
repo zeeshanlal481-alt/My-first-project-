@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Book a Table — Gwadar Shinwari Restaurant</title>
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo"><span class="logo-main">Gwadar Shinwari</span><span class="logo-sub">Restaurant & BBQ</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="facilities.html">Facilities</a>
+      <a href="about.html">About</a><a href="location.html">Location</a>
+      <a href="reviews.html">Reviews</a><a href="contact.html">Contact</a>
+    </div>
+    <a href="booking.html" class="btn btn-gold nav-cta btn-sm active">Book a Table</a>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav-mobile">
+    <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="facilities.html">Facilities</a>
+    <a href="about.html">About</a><a href="location.html">Location</a>
+    <a href="reviews.html">Reviews</a><a href="contact.html">Contact</a>
+    <a href="booking.html" style="color:var(--gold-light)">📅 Book a Table</a>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="hero-eyebrow" style="justify-content:center;display:flex;">Reserve Your Seat</div>
+    <h1>Book a Table</h1>
+    <p style="color:var(--tan-light);margin-top:0.5rem;">Secure your table in advance for the best dining experience</p>
+    <div class="breadcrumb"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span>Book a Table</span></div>
+  </div>
+</div>
+
+<section class="section form-section">
+  <div class="container">
+    <div class="grid-2" style="align-items:start;gap:3rem;">
+
+      <!-- Info Sidebar -->
+      <div class="fade-in">
+        <span class="section-eyebrow">Why Book in Advance?</span>
+        <h2 class="section-title" style="font-size:2rem;">Guaranteed Seating & Priority Service</h2>
+        <p style="color:#6B5B3E;margin-bottom:2rem;">Walk-ins are welcome, but booking ahead ensures your preferred table, seating area, and a dedicated server for your visit.</p>
+
+        <div style="display:flex;flex-direction:column;gap:1.25rem;margin-bottom:2rem;">
+          <div class="info-row" style="background:#fff;padding:1.25rem;border-radius:var(--radius-sm);box-shadow:0 2px 12px rgba(0,0,0,0.06);">
+            <div class="info-icon"><i class="fas fa-clock"></i></div>
+            <div class="info-text">
+              <strong>Opening Hours</strong>
+              <span>Every Day · 11:00 AM – 12:00 Midnight</span>
+            </div>
+          </div>
+          <div class="info-row" style="background:#fff;padding:1.25rem;border-radius:var(--radius-sm);box-shadow:0 2px 12px rgba(0,0,0,0.06);">
+            <div class="info-icon"><i class="fas fa-users"></i></div>
+            <div class="info-text">
+              <strong>Group & Event Bookings</strong>
+              <span>We accommodate groups of 2–100+ guests. Call for large events.</span>
+            </div>
+          </div>
+          <div class="info-row" style="background:#fff;padding:1.25rem;border-radius:var(--radius-sm);box-shadow:0 2px 12px rgba(0,0,0,0.06);">
+            <div class="info-icon"><i class="fas fa-phone"></i></div>
+            <div class="info-text">
+              <strong>Prefer to Call?</strong>
+              <span>+92 300 123 4567 — we'll book you in instantly.</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="background:linear-gradient(135deg,var(--charcoal),var(--smoke));border-radius:var(--radius);padding:1.75rem;color:#fff;">
+          <h3 style="color:var(--gold-light);margin-bottom:0.5rem;font-size:1.1rem;">Quick WhatsApp Booking</h3>
+          <p style="font-size:0.88rem;color:var(--tan);margin-bottom:1rem;">Prefer WhatsApp? Send us a message and we'll confirm your table instantly.</p>
+          <button class="btn btn-whatsapp wa-general-btn"><i class="fab fa-whatsapp"></i> Book via WhatsApp</button>
+        </div>
+      </div>
+
+      <!-- Booking Form -->
+      <div class="form-card fade-in">
+        <h2 style="font-family:var(--ff-display);color:var(--charcoal);margin-bottom:0.25rem;font-size:1.6rem;">Reserve Your Table</h2>
+        <p style="color:#888;font-size:0.88rem;margin-bottom:1.75rem;">Fill in the details below and we'll confirm your booking.</p>
+
+        <form data-validate-form>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name <span class="req">*</span></label>
+              <input type="text" placeholder="e.g. Ahmed Ali" required data-validate="text" />
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group">
+              <label>Phone Number <span class="req">*</span></label>
+              <input type="tel" placeholder="+92 300 123 4567" required data-validate="phone" />
+              <span class="error-msg"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Date <span class="req">*</span></label>
+              <input type="date" required data-validate="date" />
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group">
+              <label>Time <span class="req">*</span></label>
+              <select required>
+                <option value="">Select a time</option>
+                <option>11:00 AM</option><option>11:30 AM</option>
+                <option>12:00 PM</option><option>12:30 PM</option>
+                <option>1:00 PM</option><option>1:30 PM</option>
+                <option>2:00 PM</option><option>2:30 PM</option>
+                <option>3:00 PM</option><option>4:00 PM</option>
+                <option>5:00 PM</option><option>6:00 PM</option>
+                <option>6:30 PM</option><option>7:00 PM</option>
+                <option>7:30 PM</option><option>8:00 PM</option>
+                <option>8:30 PM</option><option>9:00 PM</option>
+                <option>9:30 PM</option><option>10:00 PM</option>
+                <option>10:30 PM</option><option>11:00 PM</option>
+              </select>
+              <span class="error-msg"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Number of Guests <span class="req">*</span></label>
+              <input type="number" min="1" max="50" placeholder="e.g. 4" required data-validate="guests" />
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group">
+              <label>Seating Preference</label>
+              <select>
+                <option value="">No Preference</option>
+                <option>Indoor — Air Conditioned</option>
+                <option>Outdoor — Open Air</option>
+                <option>Family Hall — Private</option>
+                <option>Near Live BBQ Area</option>
+              </select>
+              <span class="error-msg"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Special Requests</label>
+            <textarea placeholder="Birthday celebration? Dietary requirements? Special occasion? Let us know!"></textarea>
+            <span class="error-msg"></span>
+          </div>
+
+          <button type="submit" class="btn btn-gold form-submit btn-lg">
+            <i class="fas fa-calendar-check"></i> Confirm Reservation
+          </button>
+
+          <div class="success-banner">
+            <i class="fas fa-check-circle" style="font-size:1.5rem;"></i>
+            <div>
+              <strong>Reservation Received!</strong><br/>
+              <span style="font-size:0.88rem;font-weight:400;">We'll call or WhatsApp you within 30 minutes to confirm your table. Thank you!</span>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-logo"><span class="logo-main">Gwadar Shinwari</span><span class="logo-sub">Restaurant & BBQ</span></div>
+      <p class="footer-about-text">Authentic Shinwari cuisine in Gwadar since 2010.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Quick Links</h4><ul class="footer-links">
+      <li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li>
+      <li><a href="facilities.html">Facilities</a></li><li><a href="booking.html">Book a Table</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Seating Options</h4><ul class="footer-links">
+      <li><a href="facilities.html">Indoor Dining</a></li>
+      <li><a href="facilities.html">Outdoor Seating</a></li>
+      <li><a href="facilities.html">Family Hall</a></li>
+      <li><a href="facilities.html">Live BBQ Area</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Contact</h4>
+      <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Gwadar, Balochistan</span></div>
+      <div class="footer-contact-item"><i class="fas fa-phone"></i><span>+92 300 123 4567</span></div>
+      <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Daily 11AM – 12AM</span></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container">© 2025 <span>Gwadar Shinwari Restaurant</span>. All rights reserved.</div></div>
+</footer>
+
+<a class="whatsapp-float wa-general-btn"><i class="fab fa-whatsapp"></i><span class="tooltip">Chat on WhatsApp</span></a>
+<script src="script.js"></script>
+</body>
+</html>
